@@ -16,6 +16,8 @@ ________________________________________<br>
 ________________________________________<br>
 # Network Topology Diagram
 (Insert your Packet Tracer screenshot showing R1—S1—PC1/PC2 and R2—S2—PC3/PC4, plus R1–R2 Serial link S0/0/0.)<br>
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/14534aa7-6536-4fa7-b427-35922940f586" />
+
 ________________________________________<br>
 Addressing Table (from activity)<br>
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -111,6 +113,11 @@ ________________________________________<br>
 •	Save: copy running-config startup-config / wr <br>
 ________________________________________<br>
 # Output (Attach Screenshots)
+<img width="1808" height="1198" alt="image" src="https://github.com/user-attachments/assets/fa9d7bf3-4422-482e-b384-4a22a8ae9111" />
+<img width="1635" height="1193" alt="image" src="https://github.com/user-attachments/assets/18498226-31da-44ba-af45-75d967dc1ae4" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/fc0e20bc-542c-4dab-8159-e422016c3a44" />
+<img width="1883" height="1193" alt="image" src="https://github.com/user-attachments/assets/b86b1d79-675e-4e57-b708-03d88d24e08d" />
+
 •	show ip interface brief on R1 and R2 (after configuration)<br>
 •	show ip route on R1 and R2<br>
 •	Successful ping PC1 → PC4; R2 → PC2<br>
